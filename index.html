@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>For Sama ❤️</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+ margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #3a0c2e, #7a1f4b);
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 15px;
+  color: white;
+}
+
+/* Floating hearts */
+.heart {
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  background: pink;
+  transform: rotate(45deg);
+  animation: float 8s infinite ease-in;
+  opacity: 0.6;
+}
+.heart::before,
+.heart::after {
+  content: '';
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  background: pink;
+  border-radius: 50%;
+}
+.heart::before {
+  top: -10px;
+  left: 0;
+}
+.heart::after {
+  left: -10px;
+  top: 0;
+}
+
+@keyframes float {
+  0% { transform: translateY(100vh) rotate(45deg); }
+  100% { transform: translateY(-10vh) rotate(45deg); }
+}
+
+/* Center card */
+.card {
+  background: rgba(255, 192, 203, 0.15);
+  backdrop-filter: blur(12px);
+  padding: 60px;
+  border-radius: 25px;
+  text-align: center;
+  box-shadow: 0 0 40px rgba(255, 105, 180, 0.4);
+  animation: fadeIn 2s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.8); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+h1 {
+  font-size: clamp(2rem, 5vw, 2.8rem);
+  color: #ffb6c1;
+  letter-spacing: 2px;
+}
+
+p {
+  margin-top: 15px;
+  font-size: clamp(2rem, 5vw, 2.8rem);
+  color: #ffe4ec;
+}
+
+button {
+  margin-top: 40px;
+  padding: 15px 40px;
+  font-size: 1.1rem;
+  border: none;
+  border-radius: 50px;
+  background: linear-gradient(45deg, #ff5fa2, #ff9acb);
+  color: white;
+  cursor: pointer;
+  transition: 0.4s;
+  box-shadow: 0 10px 25px rgba(255, 95, 162, 0.5);
+}
+
+button:hover {
+  transform: scale(1.08);
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+  <h1>Samsomty ✨</h1>
+  <p>This was specialy made for you</p>
+  
+  <button onclick="location.href='./birthday.html'">
+  Enter the Surprise
+  </button>
+
+
+</div>
+
+<script>
+// generate hearts
+for (let i = 0; i < 25; i++) {
+  const heart = document.createElement('div');
+  heart.className = 'heart';
+  heart.style.left = Math.random() * 100 + 'vw';
+  heart.style.animationDuration = (5 + Math.random() * 5) + 's';
+  heart.style.opacity = Math.random();
+  document.body.appendChild(heart);
+}
+</script>
+
+</body>
+</html>

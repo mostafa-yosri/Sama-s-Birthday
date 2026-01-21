@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday Sama 🎂</title>
+
+<style>
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #3a0c2e, #7a1f4b);
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  overflow: hidden;
+}
+
+.container {
+  text-align: center;
+  background: rgba(255, 192, 203, 0.18);
+  backdrop-filter: blur(12px);
+  padding: 40px 30px;
+  border-radius: 30px;
+  box-shadow: 0 0 45px rgba(255, 105, 180, 0.5);
+  width: 100%;
+  max-width: 520px;
+  
+}
+
+h1 {
+  color: #ffb6c1;
+  font-size: clamp(2rem, 5vw, 2.8rem);
+  
+}
+
+button {
+  margin-top: 30px;
+  padding: 15px 35px;
+  font-size: 1.1rem;
+  border: none;
+  border-radius: 40px;
+  background: linear-gradient(45deg, #ff5fa2, #ff9acb);
+  color: white;
+  cursor: pointer;
+  transition: 0.4s;
+}
+
+button:hover {
+  transform: scale(1.08);
+}
+
+.cake {
+  font-size: 120px;
+  margin: 20px 0;
+  display: none;
+  animation: pop 1s ease forwards;
+}
+
+@keyframes pop {
+  from { transform: scale(0); }
+  to { transform: scale(1); }
+}
+
+.message {
+  display: none;
+  font-size: clamp(0.95rem, 3.5vw, 1.1rem);
+  line-height: 1.9;
+  color: #ffe4ec;
+  margin: 20px 0;
+}
+
+.signature {
+  margin-top: 35px;
+  font-style: italic;
+  font-size: 0.9rem;
+  color: #ffd1e6;
+  opacity: 0.8;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+  <h1>Happy Birthday Sama 🎉</h1>
+  
+
+
+<button id="wishBtn" onclick="showSurprise()">Make a Wish 🎁</button>
+
+<div class="cake">
+  🎂
+  <div class="candles">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+</div>
+
+  <div class="message">
+    <p>
+      ,<br>سنة جديدة ف عمرك يا اعسل حد ف حياتي
+      سمسومتي القمووورةة سنة جديدة واحنا سوا واول عيد ميلاد ليكي واحنا سوا .<br><br>
+      بحبك قد الكون واكبر بجد وهفضل احبك لحد ما الاكسجين يخلص ,مش مبرر برضو هفضل احبك كمان <br>
+      كل سنة وانتي طيبة يا اجمل حاجه ف دنيتي كل سنة وانتي جمبي كل سنة وانتي بيتي واهلي كل سنة وانا بزهقك وبغلس عليكي دايما كل سنة وانتي بتنامي وتصحي عليا <br>
+      بحبك اوي بجد اكتر حاجه حبيتها بحبك اوي اوي يروح روحي الشخص الوحيد اللي ممكن على حقيقتي قدامه وع طبيعتي واتكلم بدون ما افكر مرتين بثق فيكي كل الثقه اللي ف الدنيا
+      وبجد انا محظوظ اوي انك ف حياتي وبجد انتي اجمل حاجه حصلتلي ف حياتي <br>
+      فخور بيكي اوي وبكل حاجة بتعمليها وبكل حاجة انتي فيها وبجد انتي قد الدنيا كلها يا سمسومتي <br>
+      ربنا يحفظك ليا يحبيبي ويديمك جمبي دايما هتلاقيني جمبك يحبيبي ف الوحش قبل الحلو وف اي وقت الدنيا فيه مش احسن حاجه هتلاقينيقيني جمبك وبسندك وهنعدي كل حاجه سوا يعمري <br>
+      بحبك اوي بجد يسما مش مستني  منك حاجه بحبك كدا بدون سبب بحبك عشان انتي معرفش ازاي وامتى بس اللي اعرفه اني بحبك اوي اوي فوق ما تتخيلي<br>
+      بنتي العسولة بحب فيكي عقليتك وطيبتك وحنانك وكياتك بحب كل تفصيلة فيكي حرفيا <br>
+      ربنا يخليكي ليا يا اجمل هدية ربنا اداهالي ف حياتي <br>
+      كل سنة وانتي طيبة يا حبيبتي كل سنة وانتي اجمل واجمد واجنن حد ف حياتي <br>
+      كل سنة وانتي بخير وسعادة وفرحة وهنا يا رب <br>
+      اول عيد ميلاد ليكي واحنا سوا وخلاص بقا كل اللي جايين هتلاقيني راشقلك  خلاص
+      حبيت اقولك كل سنة وانتي طيبة بس بطريقتي بقا  😂 <br>
+      بحبك اوي.🫶<br>
+    </p>
+
+    <div class="signature">- Your Serial Killer 😂🫶</div>
+  </div>
+
+  
+
+  
+
+
+  <audio id="song" preload="auto">
+  <source src="happy.mp3" type="audio/mpeg">
+  Your browser does not support the audio element.
+  </audio>
+
+</div>
+
+<script>
+function showSurprise() {
+  document.getElementById('wishBtn').style.display = 'none';
+  document.querySelector('.cake').style.display = 'block';
+  document.querySelector('.message').style.display = 'block';
+  document.querySelector('.signature').style.display = 'block';
+
+  const song = document.getElementById('song');
+  song.currentTime = 0;
+  song.play().catch(() => {
+    alert("Tap anywhere to play the music 🎶");
+  });
+}
+
+
+</script>
+
+</body>
+</html>
